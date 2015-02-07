@@ -70,4 +70,6 @@ phpunit/phpunit suggests installing phpunit/php-invoker (~1.1)
 Writing lock file
 Generating autoload files
 
+--
 Not sure what the last 5 lines about "suggests installing..." means... yet!
+Apparently, all the files got installed in a folder below the 'git clone' destination named 'vendor'.
