@@ -1,3 +1,3 @@
 Welcome to the Classiphpy wiki!
 
-Installation on OS X for dummies [OS X Install]
+[OS X Install](https://github.com/EclipseGc/Classiphpy/wiki/OS-X-Install)
