@@ -1,8 +1,8 @@
 % pwd  
 /Users/kurtvanderwater/git/Classiphpy  
 % cat run.php  
-    <?php
 
+    <?php
     $data = [
       "defaults" => [
         "namespace" => "EclipseGc"
@@ -45,9 +45,8 @@
       ]
     ];
 
-$output = new \Classiphpy\Output\DefaultOutput('testout');
-$test = new Classiphpy(['\Classiphpy\Definition\DefaultDefinition'], $output);
-$processor = new \Classiphpy\Processor\PSR4PhpProcessor('src');
-$test->build($data, $processor);
-
-?>
+    $output = new \Classiphpy\Output\DefaultOutput('testout');
+    $test = new Classiphpy(['\Classiphpy\Definition\DefaultDefinition'], $output);
+    $processor = new \Classiphpy\Processor\PSR4PhpProcessor('src');
+    $test->build($data, $processor);
+    ?>
