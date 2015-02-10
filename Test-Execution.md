@@ -50,6 +50,7 @@
     $test = new Classiphpy(['\Classiphpy\Definition\DefaultDefinition'], $output);
     $processor = new \Classiphpy\Processor\PSR4PhpProcessor('src');
     $test->build($data, $processor);
+
     ?>
 
 % php run.php   
