@@ -50,3 +50,7 @@
     $processor = new \Classiphpy\Processor\PSR4PhpProcessor('src');
     $test->build($data, $processor);
     ?>
+
+% php run.php   
+PHP Fatal error:  Class 'Classiphpy\Output\DefaultOutput' not found in /Users/kurtvanderwater/git/Classiphpy/run.php on line 45  
+Fatal error: Class 'Classiphpy\Output\DefaultOutput' not found in /Users/kurtvanderwater/git/Classiphpy/run.php on line 45  
