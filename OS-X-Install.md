@@ -62,14 +62,14 @@ Installing dependencies (including require-dev)
   - Installing phpunit/phpunit (4.5.0)
     Downloading: 100%         
 
-phpdocumentor/reflection-docblock suggests installing dflydev/markdown (~1.0)
-phpdocumentor/reflection-docblock suggests installing erusev/parsedown (~1.0)
-sebastian/global-state suggests installing ext-uopz (*)
-phpunit/php-code-coverage suggests installing ext-xdebug (>=2.2.1)
-phpunit/phpunit suggests installing phpunit/php-invoker (~1.1)
-Writing lock file
-Generating autoload files
+phpdocumentor/reflection-docblock suggests installing dflydev/markdown (~1.0)  
+phpdocumentor/reflection-docblock suggests installing erusev/parsedown (~1.0)  
+sebastian/global-state suggests installing ext-uopz (*)  
+phpunit/php-code-coverage suggests installing ext-xdebug (>=2.2.1)  
+phpunit/phpunit suggests installing phpunit/php-invoker (~1.1)  
+Writing lock file  
+Generating autoload files  
 
---
-Not sure what the last 5 lines about "suggests installing..." means... yet!
-Apparently, all the files got installed in a folder below the 'git clone' destination named 'vendor'.
+--  
+Not sure what the last 5 lines about "suggests installing..." means... yet!  
+Apparently, all the files got installed in a folder below the 'git clone' destination named 'vendor'.  
