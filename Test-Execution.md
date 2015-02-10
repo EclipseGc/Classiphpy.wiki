@@ -1,6 +1,6 @@
 % pwd  
 /Users/kurtvanderwater/git/Classiphpy  
-% cat run.php
+% cat run.php  
 <?php
 
 $data = [
