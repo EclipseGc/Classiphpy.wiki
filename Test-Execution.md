@@ -53,6 +53,11 @@
 
     ?>
 
+% php -v  
+    PHP 5.5.18 (cli) (built: Oct 29 2014 07:32:00)  
+    Copyright (c) 1997-2014 The PHP Group  
+    Zend Engine v2.5.0, Copyright (c) 1998-2014 Zend Technologies  
+
 % php run.php   
 PHP Fatal error:  Class 'Classiphpy\Output\DefaultOutput' not found in /Users/kurtvanderwater/git/Classiphpy/run.php on line 45  
 Fatal error: Class 'Classiphpy\Output\DefaultOutput' not found in /Users/kurtvanderwater/git/Classiphpy/run.php on line 45  
